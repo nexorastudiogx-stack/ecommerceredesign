@@ -63,7 +63,7 @@ stage.addEventListener('touchend', event => {
 }, {passive:true});
 const hint = document.createElement('p');
 hint.className = 'mobile-hint';
-hint.textContent = 'Tap a slide to zoom in and read details. Swipe left or right to move between slides.';
+hint.textContent = 'Tap a slide to open it. Use Zoom in to read details or swipe between slides.';
 document.querySelector('.disclaimer').after(hint);
 document.querySelectorAll('figcaption a').forEach(link => { link.textContent = 'Open full size ↗'; });
 const nav = document.querySelector('.chapters');
@@ -94,3 +94,12 @@ function scheduleChapter() {
 window.addEventListener('scroll', scheduleChapter, {passive:true});
 window.addEventListener('resize', scheduleChapter);
 updateChapter();
+
+const prototypeLink = document.querySelector('.header-links .pill');
+const footer = document.querySelector('footer');
+if (prototypeLink && footer) {
+  const footerLink = prototypeLink.cloneNode(true);
+  footerLink.className = 'footer-prototype';
+  footerLink.textContent = 'Open prototype ↗';
+  footer.append(footerLink);
+}
