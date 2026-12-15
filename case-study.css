@@ -66,6 +66,7 @@ footer{justify-content:space-between;padding:24px 0 36px;border-top:1px solid va
   .viewer-bar{padding-top:env(safe-area-inset-top);font-size:14px}
   .viewer-stage{flex:1;align-content:center;touch-action:pan-y}
   .viewer-stage.is-zoomed{touch-action:auto}
+  .viewer-stage.is-zoomed img{width:400%}
   .viewer-stage img{max-height:70vh}
   .viewer button{min-height:44px;padding:8px 12px;font-size:14px}
   .viewer-controls{flex:none}
