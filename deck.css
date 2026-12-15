@@ -1,0 +1,23 @@
+/* The original slides remain intact inside a responsive, single-slide stage. */
+html, body { margin: 0 !important; padding: 0 !important; min-height: 100%; width: auto !important; background: #172331 !important; }
+* { box-sizing: border-box; }
+.deck-nav { position: sticky; top: 0; z-index: 10; min-height: 64px; padding: 10px 16px; display: flex; align-items: center; gap: 10px; background: #172331; border-bottom: 1px solid #475462; color: #fff; font: 600 14px/1.3 Arial, sans-serif; }
+.deck-nav a, .deck-nav button, .deck-nav select { color: #fff; background: #263748; border: 1px solid #526171; border-radius: 12px; padding: 9px 12px; font: inherit; text-decoration: none; }
+.deck-nav button { cursor: pointer; }
+.deck-nav select { flex: 1; min-width: 0; max-width: 540px; }
+.deck-controls { display: flex; gap: 6px; margin-left: auto; }
+.deck-nav button:disabled { opacity: .45; cursor: default; }
+.deck-viewport { width: 100%; overflow: auto; min-height: calc(100dvh - 128px); display: flex; align-items: center; background: #0f1923; }
+.deck-stage { position: relative; flex: none; margin: auto; }
+#deck { position: absolute; top: 0; left: 0; margin: 0 !important; width: 1600px !important; transform-origin: top left; }
+#deck .sl { display: none !important; margin: 0 !important; }
+#deck .sl.is-active { display: block !important; }
+.deck-reading { color: #e5ebf1; max-width: 1100px; margin: 0 auto; padding: 16px 20px 30px; font: 16px/1.6 Arial, sans-serif; }
+.deck-reading summary { cursor: pointer; font-weight: 700; }
+.deck-reading p { white-space: pre-line; }
+:focus-visible { outline: 3px solid #ffb340; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .deck-nav { gap: 5px; padding: 8px; font-size: 12px; }
+  .deck-nav a, .deck-nav button, .deck-nav select { padding: 8px 6px; border-radius: 8px; }
+  .deck-controls { gap: 3px; }
+}

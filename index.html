@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172331">
+  <meta name="description" content="Bazario is an independent e-commerce redesign concept by Ganesh Gaikwad. Explore the research, design decisions and working prototype.">
+  <title>Bazario — E-commerce redesign · Ganesh Gaikwad</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Case study navigation">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">B</span> Bazario</a>
+      <div class="nav-sections">
+        <a href="#overview">Overview</a><a href="#research">Research</a><a href="#design">Design</a><a href="#testing">Testing</a>
+      </div>
+      <a class="nav-live" href="https://ecommercev1-redesign-concept.vercel.app/" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> Independent UX case study · 2026</p>
+          <h1>Bazario,<br><em>shopping reimagined.</em></h1>
+          <p class="hero-lead">A calmer shopping experience, built around finding the right product with less friction. Meet <strong>Bazario</strong>, the working redesign concept.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="https://ecommercev1-redesign-concept.vercel.app/" target="_blank" rel="noopener noreferrer">Explore Bazario <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#overview">Read case study <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <div class="screen-frame">
+            <div class="window-bar"><i></i><i></i><i></i><span>Desktop prototype</span></div>
+            <img src="./assets/images/bazario-desktop.png" alt="Bazario redesigned desktop shopping home" fetchpriority="high">
+          </div>
+          <div class="phone-frame"><img src="./assets/images/s01-cover-2.webp" alt="Mobile shopping redesign with bottom navigation"></div>
+          <figcaption>Bazario desktop and mobile prototype screens</figcaption>
+        </figure>
+        <div class="hero-meta">
+          <div><span>Designer</span><strong>Ganesh Gaikwad</strong></div>
+          <div><span>Role</span><strong>UI/UX &amp; Product Designer</strong></div>
+          <div><span>Scope</span><strong>Research to prototype</strong></div>
+          <div><span>Platform</span><strong>Web &amp; mobile</strong></div>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" id="overview">
+      <div class="section-heading reveal"><p class="eyebrow"><span class="index">01</span> Overview</p><h2>Shopping should feel <em>simple.</em></h2></div>
+      <p class="section-lead reveal"><strong>Why Bazario?</strong> The name pairs “bazaar,” a familiar marketplace, with a digital-inspired “-io” ending. It gives the concept its own identity and helps avoid suggesting an official connection to the marketplace studied.</p>
+      <div class="overview-grid">
+        <p class="intro-text reveal">The original experience put promotions, navigation and product information in competition. The redesign gives each screen a clear job and keeps the next step visible.</p>
+        <div class="insight-stack reveal">
+          <article><span>01</span><div><h3>Clear hierarchy</h3><p>One primary action and consistent product cards help shoppers scan.</p></div></article>
+          <article><span>02</span><div><h3>Confidence before checkout</h3><p>Surface sizing, delivery and returns before the commitment.</p></div></article>
+          <article><span>03</span><div><h3>Easy to recover</h3><p>Make cart edits and human support easier to find.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="section tinted" id="research">
+      <div class="wrap">
+        <div class="section-heading reveal"><p class="eyebrow"><span class="index">02</span> Research</p><h2>From friction to <em>direction.</em></h2></div>
+        <p class="section-lead reveal">The case study maps the shopping journey through an interface audit, interviews and task-based testing. The original deck labels its research figures as illustrative.</p>
+        <div class="stats reveal">
+          <div><strong>8</strong><span>Interview profiles</span></div>
+          <div><strong>6</strong><span>Screens audited</span></div>
+          <div><strong>2</strong><span>Testing rounds</span></div>
+        </div>
+        <div class="research-grid reveal">
+          <article><span class="mini-label">FINDING 01</span><h3>Too much competing content</h3><p>Banners and offers can obscure the first useful action.</p></article>
+          <article><span class="mini-label">FINDING 02</span><h3>Hidden filters</h3><p>Shoppers need visible controls to narrow a large result set.</p></article>
+          <article><span class="mini-label">FINDING 03</span><h3>Uncertain choices</h3><p>Fit, delivery and cancellation details build confidence.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" id="design">
+      <div class="section-heading reveal"><p class="eyebrow"><span class="index">03</span> Design decisions</p><h2>A clearer path to <em>the product.</em></h2></div>
+      <p class="section-lead reveal">Compare the original marketplace audit with the Bazario desktop redesign.</p>
+      <div class="compare reveal">
+        <div class="tabs" role="tablist" aria-label="Compare home screens">
+          <button type="button" role="tab" id="tab-before" aria-controls="compare-panel" aria-selected="true" data-compare="before">Before</button>
+          <button type="button" role="tab" id="tab-after" aria-controls="compare-panel" aria-selected="false" data-compare="after">After</button>
+        </div>
+        <figure id="compare-panel" role="tabpanel" aria-labelledby="tab-before">
+          <img id="compare-image" src="./assets/images/s04-audit-1.webp" alt="Original marketplace home screen audit" loading="lazy">
+          <figcaption><span id="compare-caption">Before · Marketplace home audit</span><a id="compare-full" href="./assets/images/s04-audit-1.webp" target="_blank" rel="noopener noreferrer">View full screenshot ↗</a></figcaption>
+        </figure>
+      </div>
+      <div class="feature-grid reveal">
+        <article><span class="feature-num">01</span><h3>Focused discovery</h3><p>One hero action, category shortcuts and live filters make browsing easier.</p></article>
+        <article><span class="feature-num">02</span><h3>Fit confidence</h3><p>Visible size options and a size guide reduce uncertainty before adding to cart.</p></article>
+        <article><span class="feature-num">03</span><h3>Guided search</h3><p>A local shopping assistant asks for missing details and opens filtered results.</p></article>
+      </div>
+      <figure class="showcase reveal">
+        <img src="./assets/images/s29-ai-intro-1.webp" alt="Shopping assistant interface from the original prototype" loading="lazy">
+        <figcaption><strong>Guided shopping</strong><span>Original assistant screen · Select the right category with fewer steps.</span></figcaption>
+      </figure>
+    </section>
+    <section class="section dark" id="testing">
+      <div class="wrap">
+        <div class="section-heading reveal"><p class="eyebrow"><span class="index">04</span> Testing</p><h2>Measure, learn, <em>iterate.</em></h2></div>
+        <p class="section-lead reveal">The supplied deck illustrates a before-and-after evaluation across five tasks with six testers. These figures are illustrative and should be replaced with verified session data before presenting them as results.</p>
+        <div class="results reveal">
+          <div><span>System Usability Scale</span><strong>58 <b>→</b> 84</strong></div>
+          <div><span>Task completion</span><strong>47% <b>→</b> 100%</strong></div>
+          <div><span>Total task time</span><strong>6m 26s <b>→</b> 1m 58s</strong></div>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" id="gallery">
+      <div class="section-heading reveal"><h2>Explore <em>original work</em></h2></div>
+      <div class="gallery reveal">
+        <button type="button" class="gallery-image" id="open-image" aria-label="Enlarge current screenshot"><img id="gallery-image" src="./assets/images/bazario-desktop.png" alt="Bazario desktop home, full page" loading="lazy"></button>
+        <div class="gallery-bar"><div><span class="mini-label" id="gallery-count">01 / 18</span><h3 id="gallery-title">Bazario desktop home · full page</h3></div><div class="gallery-controls"><button id="gallery-prev" type="button" aria-label="Previous screenshot">←</button><button id="gallery-next" type="button" aria-label="Next screenshot">→</button></div></div>
+      </div>
+      <a class="button secondary deck-link" href="./deck.html">Open full slide walkthrough <span aria-hidden="true">↗</span></a>
+    </section>
+    <section class="closing">
+      <div class="wrap closing-inner">
+        <div><p class="eyebrow">Try the prototype</p><h2>Visit <em>Bazario.</em></h2><p>Explore the interactive shopping concept on desktop or mobile.</p></div>
+        <a class="button primary" href="https://ecommercev1-redesign-concept.vercel.app/" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> Ganesh Gaikwad</span><span>Independent concept · No marketplace affiliation</span><a href="https://www.linkedin.com/in/ganesh-sanjay-gaikwad-342321417/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></footer>
+  <dialog id="lightbox" aria-label="Screenshot viewer">
+    <div class="lightbox-top"><span id="lightbox-title"></span><button type="button" id="close-image" aria-label="Close screenshot">×</button></div>
+    <img id="lightbox-image" alt="">
+    <div class="lightbox-controls"><button type="button" id="lightbox-prev" aria-label="Previous screenshot">←</button><span id="lightbox-count"></span><button type="button" id="lightbox-next" aria-label="Next screenshot">→</button></div>
+  </dialog>
+</body>
+</html>
