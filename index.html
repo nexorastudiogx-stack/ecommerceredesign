@@ -1,137 +1,210 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172331">
-  <meta name="description" content="Bazario is an independent e-commerce redesign concept by Ganesh Gaikwad. Explore the research, design decisions and working prototype.">
-  <title>Bazario — E-commerce redesign · Ganesh Gaikwad</title>
-  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <div class="reading-progress" aria-hidden="true"></div>
-  <header class="site-header">
-    <nav class="nav wrap" aria-label="Case study navigation">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">B</span> Bazario</a>
-      <div class="nav-sections">
-        <a href="#overview">Overview</a><a href="#research">Research</a><a href="#design">Design</a><a href="#testing">Testing</a>
-      </div>
-      <a class="nav-live" href="https://ecommercev1-redesign-concept.vercel.app/" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
-  <main id="main">
-    <section class="hero" id="top">
-      <div class="wrap">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="dot"></span> Independent UX case study · 2026</p>
-          <h1>Bazario,<br><em>shopping reimagined.</em></h1>
-          <p class="hero-lead">A calmer shopping experience, built around finding the right product with less friction. Meet <strong>Bazario</strong>, the working redesign concept.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="https://ecommercev1-redesign-concept.vercel.app/" target="_blank" rel="noopener noreferrer">Explore Bazario <span aria-hidden="true">↗</span></a>
-            <a class="button secondary" href="#overview">Read case study <span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-        <figure class="hero-visual">
-          <div class="screen-frame">
-            <div class="window-bar"><i></i><i></i><i></i><span>Desktop prototype</span></div>
-            <img src="./assets/images/bazario-desktop.png" alt="Bazario redesigned desktop shopping home" fetchpriority="high">
-          </div>
-          <div class="phone-frame"><img src="./assets/images/s01-cover-2.webp" alt="Mobile shopping redesign with bottom navigation"></div>
-          <figcaption>Bazario desktop and mobile prototype screens</figcaption>
-        </figure>
-        <div class="hero-meta">
-          <div><span>Designer</span><strong>Ganesh Gaikwad</strong></div>
-          <div><span>Role</span><strong>UI/UX &amp; Product Designer</strong></div>
-          <div><span>Scope</span><strong>Research to prototype</strong></div>
-          <div><span>Platform</span><strong>Web &amp; mobile</strong></div>
-        </div>
-      </div>
-    </section>
-    <section class="section wrap" id="overview">
-      <div class="section-heading reveal"><p class="eyebrow"><span class="index">01</span> Overview</p><h2>Shopping should feel <em>simple.</em></h2></div>
-      <p class="section-lead reveal"><strong>Why Bazario?</strong> The name pairs “bazaar,” a familiar marketplace, with a digital-inspired “-io” ending. It gives the concept its own identity and helps avoid suggesting an official connection to the marketplace studied.</p>
-      <div class="overview-grid">
-        <p class="intro-text reveal">The original experience put promotions, navigation and product information in competition. The redesign gives each screen a clear job and keeps the next step visible.</p>
-        <div class="insight-stack reveal">
-          <article><span>01</span><div><h3>Clear hierarchy</h3><p>One primary action and consistent product cards help shoppers scan.</p></div></article>
-          <article><span>02</span><div><h3>Confidence before checkout</h3><p>Surface sizing, delivery and returns before the commitment.</p></div></article>
-          <article><span>03</span><div><h3>Easy to recover</h3><p>Make cart edits and human support easier to find.</p></div></article>
-        </div>
-      </div>
-    </section>
-    <section class="section tinted" id="research">
-      <div class="wrap">
-        <div class="section-heading reveal"><p class="eyebrow"><span class="index">02</span> Research</p><h2>From friction to <em>direction.</em></h2></div>
-        <p class="section-lead reveal">The case study maps the shopping journey through an interface audit, interviews and task-based testing. The original deck labels its research figures as illustrative.</p>
-        <div class="stats reveal">
-          <div><strong>8</strong><span>Interview profiles</span></div>
-          <div><strong>6</strong><span>Screens audited</span></div>
-          <div><strong>2</strong><span>Testing rounds</span></div>
-        </div>
-        <div class="research-grid reveal">
-          <article><span class="mini-label">FINDING 01</span><h3>Too much competing content</h3><p>Banners and offers can obscure the first useful action.</p></article>
-          <article><span class="mini-label">FINDING 02</span><h3>Hidden filters</h3><p>Shoppers need visible controls to narrow a large result set.</p></article>
-          <article><span class="mini-label">FINDING 03</span><h3>Uncertain choices</h3><p>Fit, delivery and cancellation details build confidence.</p></article>
-        </div>
-      </div>
-    </section>
-    <section class="section wrap" id="design">
-      <div class="section-heading reveal"><p class="eyebrow"><span class="index">03</span> Design decisions</p><h2>A clearer path to <em>the product.</em></h2></div>
-      <p class="section-lead reveal">Compare the original marketplace audit with the Bazario desktop redesign.</p>
-      <div class="compare reveal">
-        <div class="tabs" role="tablist" aria-label="Compare home screens">
-          <button type="button" role="tab" id="tab-before" aria-controls="compare-panel" aria-selected="true" data-compare="before">Before</button>
-          <button type="button" role="tab" id="tab-after" aria-controls="compare-panel" aria-selected="false" data-compare="after">After</button>
-        </div>
-        <figure id="compare-panel" role="tabpanel" aria-labelledby="tab-before">
-          <img id="compare-image" src="./assets/images/s04-audit-1.webp" alt="Original marketplace home screen audit" loading="lazy">
-          <figcaption><span id="compare-caption">Before · Marketplace home audit</span><a id="compare-full" href="./assets/images/s04-audit-1.webp" target="_blank" rel="noopener noreferrer">View full screenshot ↗</a></figcaption>
-        </figure>
-      </div>
-      <div class="feature-grid reveal">
-        <article><span class="feature-num">01</span><h3>Focused discovery</h3><p>One hero action, category shortcuts and live filters make browsing easier.</p></article>
-        <article><span class="feature-num">02</span><h3>Fit confidence</h3><p>Visible size options and a size guide reduce uncertainty before adding to cart.</p></article>
-        <article><span class="feature-num">03</span><h3>Guided search</h3><p>A local shopping assistant asks for missing details and opens filtered results.</p></article>
-      </div>
-      <figure class="showcase reveal">
-        <img src="./assets/images/s29-ai-intro-1.webp" alt="Shopping assistant interface from the original prototype" loading="lazy">
-        <figcaption><strong>Guided shopping</strong><span>Original assistant screen · Select the right category with fewer steps.</span></figcaption>
-      </figure>
-    </section>
-    <section class="section dark" id="testing">
-      <div class="wrap">
-        <div class="section-heading reveal"><p class="eyebrow"><span class="index">04</span> Testing</p><h2>Measure, learn, <em>iterate.</em></h2></div>
-        <p class="section-lead reveal">The supplied deck illustrates a before-and-after evaluation across five tasks with six testers. These figures are illustrative and should be replaced with verified session data before presenting them as results.</p>
-        <div class="results reveal">
-          <div><span>System Usability Scale</span><strong>58 <b>→</b> 84</strong></div>
-          <div><span>Task completion</span><strong>47% <b>→</b> 100%</strong></div>
-          <div><span>Total task time</span><strong>6m 26s <b>→</b> 1m 58s</strong></div>
-        </div>
-      </div>
-    </section>
-    <section class="section wrap" id="gallery">
-      <div class="section-heading reveal"><h2>Explore <em>original work</em></h2></div>
-      <div class="gallery reveal">
-        <button type="button" class="gallery-image" id="open-image" aria-label="Enlarge current screenshot"><img id="gallery-image" src="./assets/images/bazario-desktop.png" alt="Bazario desktop home, full page" loading="lazy"></button>
-        <div class="gallery-bar"><div><span class="mini-label" id="gallery-count">01 / 18</span><h3 id="gallery-title">Bazario desktop home · full page</h3></div><div class="gallery-controls"><button id="gallery-prev" type="button" aria-label="Previous screenshot">←</button><button id="gallery-next" type="button" aria-label="Next screenshot">→</button></div></div>
-      </div>
-      <a class="button secondary deck-link" href="./deck.html">Open full slide walkthrough <span aria-hidden="true">↗</span></a>
-    </section>
-    <section class="closing">
-      <div class="wrap closing-inner">
-        <div><p class="eyebrow">Try the prototype</p><h2>Visit <em>Bazario.</em></h2><p>Explore the interactive shopping concept on desktop or mobile.</p></div>
-        <a class="button primary" href="https://ecommercev1-redesign-concept.vercel.app/" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-  </main>
-  <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> Ganesh Gaikwad</span><span>Independent concept · No marketplace affiliation</span><a href="https://www.linkedin.com/in/ganesh-sanjay-gaikwad-342321417/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></footer>
-  <dialog id="lightbox" aria-label="Screenshot viewer">
-    <div class="lightbox-top"><span id="lightbox-title"></span><button type="button" id="close-image" aria-label="Close screenshot">×</button></div>
-    <img id="lightbox-image" alt="">
-    <div class="lightbox-controls"><button type="button" id="lightbox-prev" aria-label="Previous screenshot">←</button><span id="lightbox-count"></span><button type="button" id="lightbox-next" aria-label="Next screenshot">→</button></div>
-  </dialog>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17212a"><meta name="description" content="Bazario: an independent Amazon.in redesign concept by Ganesh Gaikwad. Explore the complete visual case study.">
+<title>Bazario: Amazon Redesign Concept · Ganesh Gaikwad</title>
+<link rel="icon" href="./assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="./case-study.css"><script src="./case-study.js" defer></script></head>
+<body><a class="skip" href="#slides">Skip to case study</a>
+<header class="header"><div class="header-inner"><a class="brand" href="#top"><span>B</span> Bazario</a><div class="header-links"><a href="./overview.html">Project overview</a><a class="pill" href="https://ecommercev1-redesign-concept.vercel.app/" target="_blank" rel="noopener">Open prototype ↗</a></div></div></header>
+<main id="top"><section class="hero"><div class="hero-inner"><p class="eyebrow">Independent UX case study · Ganesh Gaikwad</p>
+<h1>Bazario: Amazon<br><em>Redesign Concept</em></h1>
+<p class="intro">A calmer shopping experience, from product discovery to checkout. Explore the complete visual walkthrough of the concept.</p>
+<div class="hero-actions"><a class="pill" href="#slide-01">Explore the case study ↓</a><a class="text-link" href="./deck.html">Read the text walkthrough ↗</a></div>
+<p class="note">Bazario takes its name from “bazaar” and the digital “-io” ending. This independent portfolio concept is not affiliated with Amazon.</p></div></section>
+<nav class="chapters" aria-label="Case study chapters"><div><a href="#slide-01">Introduction</a><a href="#slide-04">Research</a><a href="#slide-12">Flows &amp; wireframes</a><a href="#slide-18">Visual design</a><a href="#slide-23">Offers</a><a href="#slide-25">Shopping assistant</a><a href="#slide-28">Testing &amp; reflection</a></div></nav>
+<section class="slides" id="slides" aria-label="Visual case study"><p class="disclaimer">The supplied slides contain illustrative research, quotes and testing figures. These are concept examples and should be replaced with verified findings before presenting them as research results.</p>
+<figure class="slide" id="slide-01">
+    <button class="slide-image" type="button" data-slide="0" aria-label="Enlarge slide 01: Amazon.in, decluttered">
+      <img src="./assets/case-slides/01.png" alt="Slide 01: Amazon.in, decluttered" width="3200" height="1800" fetchpriority="high">
+    </button>
+    <figcaption><span>01 / 32 · Introduction</span><strong>Amazon.in, decluttered</strong><a href="./assets/case-slides/01.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-02">
+    <button class="slide-image" type="button" data-slide="1" aria-label="Enlarge slide 02: At a glance">
+      <img src="./assets/case-slides/02.png" alt="Slide 02: At a glance" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>02 / 32 · Introduction</span><strong>At a glance</strong><a href="./assets/case-slides/02.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-03">
+    <button class="slide-image" type="button" data-slide="2" aria-label="Enlarge slide 03: Project overview">
+      <img src="./assets/case-slides/03.png" alt="Slide 03: Project overview" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>03 / 32 · Introduction</span><strong>Project overview</strong><a href="./assets/case-slides/03.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-04">
+    <button class="slide-image" type="button" data-slide="3" aria-label="Enlarge slide 04: Site audit">
+      <img src="./assets/case-slides/04.png" alt="Slide 04: Site audit" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>04 / 32 · Research</span><strong>Site audit</strong><a href="./assets/case-slides/04.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-05">
+    <button class="slide-image" type="button" data-slide="4" aria-label="Enlarge slide 05: Design goals">
+      <img src="./assets/case-slides/05.png" alt="Slide 05: Design goals" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>05 / 32 · Research</span><strong>Design goals</strong><a href="./assets/case-slides/05.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-06">
+    <button class="slide-image" type="button" data-slide="5" aria-label="Enlarge slide 06: Research method">
+      <img src="./assets/case-slides/06.png" alt="Slide 06: Research method" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>06 / 32 · Research</span><strong>Research method</strong><a href="./assets/case-slides/06.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-07">
+    <button class="slide-image" type="button" data-slide="6" aria-label="Enlarge slide 07: Participants">
+      <img src="./assets/case-slides/07.png" alt="Slide 07: Participants" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>07 / 32 · Research</span><strong>Participants</strong><a href="./assets/case-slides/07.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-08">
+    <button class="slide-image" type="button" data-slide="7" aria-label="Enlarge slide 08: Recurring frustrations">
+      <img src="./assets/case-slides/08.png" alt="Slide 08: Recurring frustrations" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>08 / 32 · Research</span><strong>Recurring frustrations</strong><a href="./assets/case-slides/08.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-09">
+    <button class="slide-image" type="button" data-slide="8" aria-label="Enlarge slide 09: Research quotes">
+      <img src="./assets/case-slides/09.png" alt="Slide 09: Research quotes" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>09 / 32 · Research</span><strong>Research quotes</strong><a href="./assets/case-slides/09.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-10">
+    <button class="slide-image" type="button" data-slide="9" aria-label="Enlarge slide 10: Personas">
+      <img src="./assets/case-slides/10.png" alt="Slide 10: Personas" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>10 / 32 · Research</span><strong>Personas</strong><a href="./assets/case-slides/10.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-11">
+    <button class="slide-image" type="button" data-slide="10" aria-label="Enlarge slide 11: From insights to design">
+      <img src="./assets/case-slides/11.png" alt="Slide 11: From insights to design" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>11 / 32 · Research</span><strong>From insights to design</strong><a href="./assets/case-slides/11.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-12">
+    <button class="slide-image" type="button" data-slide="11" aria-label="Enlarge slide 12: Find and buy running shoes">
+      <img src="./assets/case-slides/12.png" alt="Slide 12: Find and buy running shoes" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>12 / 32 · Flows &amp; wireframes</span><strong>Find and buy running shoes</strong><a href="./assets/case-slides/12.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-13">
+    <button class="slide-image" type="button" data-slide="12" aria-label="Enlarge slide 13: Cancel an order or reach a person">
+      <img src="./assets/case-slides/13.png" alt="Slide 13: Cancel an order or reach a person" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>13 / 32 · Flows &amp; wireframes</span><strong>Cancel an order or reach a person</strong><a href="./assets/case-slides/13.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-14">
+    <button class="slide-image" type="button" data-slide="13" aria-label="Enlarge slide 14: Home before: wireframe">
+      <img src="./assets/case-slides/14.png" alt="Slide 14: Home before: wireframe" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>14 / 32 · Flows &amp; wireframes</span><strong>Home before: wireframe</strong><a href="./assets/case-slides/14.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-15">
+    <button class="slide-image" type="button" data-slide="14" aria-label="Enlarge slide 15: Home after: wireframe">
+      <img src="./assets/case-slides/15.png" alt="Slide 15: Home after: wireframe" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>15 / 32 · Flows &amp; wireframes</span><strong>Home after: wireframe</strong><a href="./assets/case-slides/15.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-16">
+    <button class="slide-image" type="button" data-slide="15" aria-label="Enlarge slide 16: Product page: wireframe">
+      <img src="./assets/case-slides/16.png" alt="Slide 16: Product page: wireframe" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>16 / 32 · Flows &amp; wireframes</span><strong>Product page: wireframe</strong><a href="./assets/case-slides/16.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-17">
+    <button class="slide-image" type="button" data-slide="16" aria-label="Enlarge slide 17: Mobile: wireframes">
+      <img src="./assets/case-slides/17.png" alt="Slide 17: Mobile: wireframes" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>17 / 32 · Flows &amp; wireframes</span><strong>Mobile: wireframes</strong><a href="./assets/case-slides/17.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-18">
+    <button class="slide-image" type="button" data-slide="17" aria-label="Enlarge slide 18: Home comparison">
+      <img src="./assets/case-slides/18.png" alt="Slide 18: Home comparison" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>18 / 32 · Visual design</span><strong>Home comparison</strong><a href="./assets/case-slides/18.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-19">
+    <button class="slide-image" type="button" data-slide="18" aria-label="Enlarge slide 19: Browsing comparison">
+      <img src="./assets/case-slides/19.png" alt="Slide 19: Browsing comparison" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>19 / 32 · Visual design</span><strong>Browsing comparison</strong><a href="./assets/case-slides/19.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-20">
+    <button class="slide-image" type="button" data-slide="19" aria-label="Enlarge slide 20: Visual language">
+      <img src="./assets/case-slides/20.png" alt="Slide 20: Visual language" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>20 / 32 · Visual design</span><strong>Visual language</strong><a href="./assets/case-slides/20.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-21">
+    <button class="slide-image" type="button" data-slide="20" aria-label="Enlarge slide 21: Light and dark themes">
+      <img src="./assets/case-slides/21.png" alt="Slide 21: Light and dark themes" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>21 / 32 · Visual design</span><strong>Light and dark themes</strong><a href="./assets/case-slides/21.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-22">
+    <button class="slide-image" type="button" data-slide="21" aria-label="Enlarge slide 22: Size and fit confidence">
+      <img src="./assets/case-slides/22.png" alt="Slide 22: Size and fit confidence" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>22 / 32 · Visual design</span><strong>Size and fit confidence</strong><a href="./assets/case-slides/22.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-23">
+    <button class="slide-image" type="button" data-slide="22" aria-label="Enlarge slide 23: Offers without clutter">
+      <img src="./assets/case-slides/23.png" alt="Slide 23: Offers without clutter" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>23 / 32 · Offers</span><strong>Offers without clutter</strong><a href="./assets/case-slides/23.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-24">
+    <button class="slide-image" type="button" data-slide="23" aria-label="Enlarge slide 24: Product offers tab">
+      <img src="./assets/case-slides/24.png" alt="Slide 24: Product offers tab" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>24 / 32 · Offers</span><strong>Product offers tab</strong><a href="./assets/case-slides/24.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-25">
+    <button class="slide-image" type="button" data-slide="24" aria-label="Enlarge slide 25: Shopping assistant introduction">
+      <img src="./assets/case-slides/25.png" alt="Slide 25: Shopping assistant introduction" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>25 / 32 · Shopping assistant</span><strong>Shopping assistant introduction</strong><a href="./assets/case-slides/25.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-26">
+    <button class="slide-image" type="button" data-slide="25" aria-label="Enlarge slide 26: Shopping assistant flow">
+      <img src="./assets/case-slides/26.png" alt="Slide 26: Shopping assistant flow" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>26 / 32 · Shopping assistant</span><strong>Shopping assistant flow</strong><a href="./assets/case-slides/26.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-27">
+    <button class="slide-image" type="button" data-slide="26" aria-label="Enlarge slide 27: Shopping assistant principles">
+      <img src="./assets/case-slides/27.png" alt="Slide 27: Shopping assistant principles" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>27 / 32 · Shopping assistant</span><strong>Shopping assistant principles</strong><a href="./assets/case-slides/27.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-28">
+    <button class="slide-image" type="button" data-slide="27" aria-label="Enlarge slide 28: Usability testing">
+      <img src="./assets/case-slides/28.png" alt="Slide 28: Usability testing" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>28 / 32 · Testing &amp; reflection</span><strong>Usability testing</strong><a href="./assets/case-slides/28.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-29">
+    <button class="slide-image" type="button" data-slide="28" aria-label="Enlarge slide 29: What testing changed">
+      <img src="./assets/case-slides/29.png" alt="Slide 29: What testing changed" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>29 / 32 · Testing &amp; reflection</span><strong>What testing changed</strong><a href="./assets/case-slides/29.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-30">
+    <button class="slide-image" type="button" data-slide="29" aria-label="Enlarge slide 30: The solution">
+      <img src="./assets/case-slides/30.png" alt="Slide 30: The solution" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>30 / 32 · Testing &amp; reflection</span><strong>The solution</strong><a href="./assets/case-slides/30.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-31">
+    <button class="slide-image" type="button" data-slide="30" aria-label="Enlarge slide 31: Reflection">
+      <img src="./assets/case-slides/31.png" alt="Slide 31: Reflection" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>31 / 32 · Testing &amp; reflection</span><strong>Reflection</strong><a href="./assets/case-slides/31.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure>
+<figure class="slide" id="slide-32">
+    <button class="slide-image" type="button" data-slide="31" aria-label="Enlarge slide 32: Thank you">
+      <img src="./assets/case-slides/32.png" alt="Slide 32: Thank you" width="3200" height="1800" loading="lazy" decoding="async">
+    </button>
+    <figcaption><span>32 / 32 · Testing &amp; reflection</span><strong>Thank you</strong><a href="./assets/case-slides/32.png" target="_blank" rel="noopener">Open original ↗</a></figcaption>
+  </figure></section>
+</main><footer><strong>Bazario · Ganesh Gaikwad</strong><a href="#top">Back to top ↑</a></footer>
+<dialog class="viewer" aria-label="Full-size slide viewer"><div class="viewer-bar"><span id="viewer-label" aria-live="polite"></span><button id="close-viewer" type="button" aria-label="Close viewer">✕</button></div>
+<img id="viewer-image" alt=""><div class="viewer-controls"><button id="prev-slide" type="button">← Previous</button><button id="next-slide" type="button">Next →</button></div></dialog>
+</body></html>
